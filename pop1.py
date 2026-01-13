@@ -34,8 +34,8 @@ st.markdown("""
 @st.cache_data
 def load_and_process():
     # Ensure these filenames match your local files exactly
-    path_bl = '/Users/yeshwanth/Desktop/pythonP/WB-BL-EL-DataAY25-26.csv'
-    path_el = '/Users/yeshwanth/Desktop/pythonP/WB-BL-EL-DataAY25-26 2.csv'
+    path_bl = 'WB-BL-EL-DataAY25-26.csv'
+    path_el = 'WB-BL-EL-DataAY25-26 2.csv'
 
     df_bl = pd.read_csv(path_bl)
     df_el = pd.read_csv(path_el)
